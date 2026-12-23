@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>W Ranch Rebaño | Ovinos Blackbelly y Katahdin en León, Guanajuato</title>
+<meta name="description" content="Criadero de ovinos Blackbelly y Katahdin en León, Gto. Pie de cría, corderas de registro, venta de semen y mejoramiento genético. Cotiza por WhatsApp.">
+<meta name="theme-color" content="#F5EEE3">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="W Ranch Rebaño">
+<meta property="og:title" content="W Ranch Rebaño | Ovinos Blackbelly y Katahdin en León, Guanajuato">
+<meta property="og:description" content="Pie de cría, corderas de registro, venta de semen y mejoramiento genético. Genética que se nota desde el primer cordero.">
+<meta property="og:image" content="assets/img/022-whatsapp-image-20261222-052301.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="W Ranch Rebaño | Ovinos Blackbelly y Katahdin">
+<meta name="twitter:description" content="Criadero de ovinos en León, Gto. Cotiza por WhatsApp.">
+<meta name="twitter:image" content="assets/img/022-whatsapp-image-20261222-052301.jpg">
+
+<!-- El estado oculto de las animaciones solo existe si hay JavaScript -->
+<script>document.documentElement.classList.add('js','loading');</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script defer src="script.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "W Ranch Rebaño",
+  "description": "Rancho ovino de León, Guanajuato dedicado a la crianza y reproducción de ovinos Blackbelly y Katahdin: pie de cría, corderas comerciales y de registro, venta de semen y mejoramiento genético.",
+  "telephone": "+524771326214",
+  "image": "assets/img/022-whatsapp-image-20261222-052301.jpg",
+  "logo": "assets/logo.png",
+  "address": { "@type": "PostalAddress", "addressLocality": "León", "addressRegion": "Guanajuato", "addressCountry": "MX" },
+  "areaServed": ["León", "Guanajuato", "El Bajío", "México"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "¿Qué razas manejan?", "acceptedAnswer": { "@type": "Answer", "text": "Criamos ovinos de las razas Blackbelly y Katahdin." } },
+    { "@type": "Question", "name": "¿Venden pie de cría?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Escríbenos y te decimos qué ejemplares hay disponibles." } },
+    { "@type": "Question", "name": "¿Tienen corderas de registro?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, vendemos corderas comerciales y de registro." } },
+    { "@type": "Question", "name": "¿Venden semen?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, ofrecemos venta de semen para mejorar la genética de tu rebaño." } },
+    { "@type": "Question", "name": "¿Cuánto cuestan los ejemplares?", "acceptedAnswer": { "@type": "Answer", "text": "Depende de la raza, la edad y el tipo de ejemplar. Escríbenos por WhatsApp y te cotizamos." } },
+    { "@type": "Question", "name": "¿Dónde están?", "acceptedAnswer": { "@type": "Answer", "text": "En León, Guanajuato. Escríbenos y coordinamos contigo." } }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- Definición compartida del texto circular del sello -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><path id="sealPath" d="M50,50 m-41,0 a41,41 0 1,1 82,0 a41,41 0 1,1 -82,0"/></defs></svg>
+
+<!-- Cargador: «El portón» -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__gate loader__gate--l"></div>
+  <div class="loader__gate loader__gate--r"></div>
+  <div class="loader__center">
+    <div class="loader__logo"></div>
+    <p class="loader__txt">Cargando el rebaño… <span id="loadPct">0</span> %</p>
+    <div class="loader__ring"></div>
+  </div>
+</div>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="spot" id="spot" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="header__in">
+    <a class="header__logo" href="#inicio" aria-label="W Ranch Rebaño, ir al inicio">
+      <img src="assets/logo.png" width="39" height="44" alt="W Ranch Rebaño, logotipo">
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#razas">Razas</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#genetica">Genética</a>
+      <a href="#galeria">Galería</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn btn--primary btn--sm header__cta" href="#contacto" data-wa="Hola, quiero informes sobre sus ovinos." data-magnetic><span>Quiero informes</span></a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__nav" aria-label="Menú móvil">
+    <a href="#rancho" style="--i:0">El rancho</a>
+    <a href="#razas" style="--i:1">Razas</a>
+    <a href="#servicios" style="--i:2">Servicios</a>
+    <a href="#genetica" style="--i:3">Genética</a>
+    <a href="#galeria" style="--i:4">Galería</a>
+    <a href="#preguntas" style="--i:5">Preguntas</a>
+  </nav>
+  <a class="btn btn--primary menu__cta" href="#contacto" data-wa="Hola, quiero informes sobre sus ovinos."><span>Quiero informes</span></a>
+</div>
+
+<main id="contenido">
+
+<!-- ============ S1 HERO ============ -->
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+  <canvas class="hero__flow" id="flow" aria-hidden="true"></canvas>
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__grid">
+    <div class="hero__text">
+      <p class="eyebrow hero__fade" style="--d:0"><i class="dot"></i>Ovinos Blackbelly &amp; Katahdin · León, Guanajuato</p>
+      <h1 id="hero-title" class="hero__title">
+        <span class="w"><span style="--i:0">Genética</span></span>
+        <span class="w"><span style="--i:1">que</span></span>
+        <span class="w w--em"><span style="--i:2"><em class="shimmer">se&nbsp;nota<svg class="underline" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9 C 40 1, 80 13, 120 6 S 180 4, 198 8" pathLength="1"/></svg></em></span></span>
+        <span class="w"><span style="--i:3">desde</span></span>
+        <span class="w"><span style="--i:4">el</span></span>
+        <span class="w"><span style="--i:5">primer</span></span>
+        <span class="w"><span style="--i:6">cordero.</span></span>
+      </h1>
+      <p class="hero__sub hero__fade" style="--d:1">En W Ranch Rebaño criamos ovinos Blackbelly y Katahdin para que cada lote te deje más carne y más rentabilidad. Pie de cría, corderas de registro, semen y mejoramiento genético, directo del rancho.</p>
+      <div class="hero__cta hero__fade" style="--d:2">
+        <a class="btn btn--primary" href="#contacto" data-wa="Hola, quiero mi pie de cría. ¿Qué ejemplares tienen disponibles?" data-magnetic><span>Quiero mi pie de cría</span></a>
+        <a class="btn btn--ghost" href="#galeria" data-magnetic><span>Ver los ejemplares</span></a>
+      </div>
+      <ul class="checks hero__fade" style="--d:3">
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.5l2.8 2.8L14 7.6"/></svg>Corderas comerciales y de registro</li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.5l2.8 2.8L14 7.6"/></svg>Venta de semen</li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.5l2.8 2.8L14 7.6"/></svg>Asesoría genética</li>
+      </ul>
+    </div>
+
+    <div class="hero__visual">
+      <div class="arch" id="arch">
+        <div class="arch__ring" aria-hidden="true"></div>
+        <div class="arch__clip">
+          <img id="heroImg" src="assets/img/022-whatsapp-image-20261222-052301.jpg" width="1200" height="1600" fetchpriority="high" alt="Cordera canela de W Ranch Rebaño con su criador en el potrero">
+        </div>
+        <div class="seal seal--hero" data-hchip aria-hidden="true">
+          <div class="seal__in">
+            <svg class="seal__ring" viewBox="0 0 100 100" focusable="false"><text><textPath href="#sealPath" textLength="256" lengthAdjust="spacing">CRIANZA • REPRODUCCIÓN • GENÉTICA • BLACKBELLY • KATAHDIN •</textPath></text></svg>
+            <div class="seal__disc"><img src="assets/img/sello-leon.jpg" width="900" height="851" alt=""></div>
+          </div>
+        </div>
+        <div class="fchip fchip--a" data-hchip><div class="fchip__in"><i class="dot"></i>Blackbelly</div></div>
+        <div class="fchip fchip--b" data-hchip><div class="fchip__in"><i class="dot"></i>Katahdin</div></div>
+        <div class="fchip fchip--c" data-hchip><div class="fchip__in"><i class="dot"></i>Pie de cría ✓</div></div>
+      </div>
+    </div>
+  </div>
+  <a class="hero__hint hero__fade" style="--d:4" href="#rancho" aria-label="Desliza para ver más"><span>Desliza</span><i></i></a>
+</section>
+
+<!-- ============ S2 MARQUESINA ============ -->
+<section class="marquee" aria-label="Razas y servicios" >
+  <div class="marquee__tilt">
+    <div class="marquee__row marquee__row--a" aria-hidden="true">
+      <div class="marquee__track"><span>Blackbelly ✦ Katahdin ✦ Pie de cría ✦ Corderas de registro ✦ Venta de semen ✦ Mejoramiento genético ✦&nbsp;</span><span>Blackbelly ✦ Katahdin ✦ Pie de cría ✦ Corderas de registro ✦ Venta de semen ✦ Mejoramiento genético ✦&nbsp;</span></div>
+    </div>
+    <div class="marquee__row marquee__row--b" aria-hidden="true">
+      <div class="marquee__track"><span>Blackbelly ✦ Katahdin ✦ Pie de cría ✦ Corderas de registro ✦ Venta de semen ✦ Mejoramiento genético ✦&nbsp;</span><span>Blackbelly ✦ Katahdin ✦ Pie de cría ✦ Corderas de registro ✦ Venta de semen ✦ Mejoramiento genético ✦&nbsp;</span></div>
+    </div>
+    <p class="sr-only">Blackbelly, Katahdin, pie de cría, corderas de registro, venta de semen y mejoramiento genético.</p>
+  </div>
+</section>
+
+<!-- ============ S3 MANIFIESTO ============ -->
+<section class="manifest" id="rancho" aria-labelledby="manifest-label" data-scene>
+  <div class="manifest__stage">
+    <svg class="topo" viewBox="0 0 800 800" aria-hidden="true" focusable="false">
+      <g fill="none" stroke="#B85A22" stroke-width="1.4">
+        <path d="M400 80 C560 70 700 190 710 360 C720 540 600 700 410 720 C230 735 90 600 90 410 C90 230 230 90 400 80Z"/>
+        <path d="M400 150 C530 145 640 240 645 372 C650 510 560 640 410 655 C260 668 150 560 150 415 C150 275 265 155 400 150Z"/>
+        <path d="M405 220 C505 220 585 292 588 385 C590 480 520 585 412 595 C300 605 215 520 213 420 C212 320 300 222 405 220Z"/>
+        <path d="M408 290 C478 292 530 340 530 400 C530 462 482 530 414 535 C345 540 285 478 285 414 C285 350 340 290 408 290Z"/>
+        <path d="M410 350 C447 350 475 378 475 410 C475 444 448 475 414 478 C378 480 345 448 345 414 C345 380 372 350 410 350Z"/>
+        <path d="M411 392 C426 392 438 402 438 414 C438 428 427 438 413 440 C398 441 386 429 386 415 C386 402 397 392 411 392Z"/>
+      </g>
+    </svg>
+    <div class="manifest__in">
+      <p class="label" data-reveal="up">01 — El rancho</p>
+      <p class="manifest__text" id="manifestText">En W Ranch Rebaño no criamos borregos: construimos <em>linaje</em>. Cada cordero lleva generaciones de selección, cuidado diario y el <em>orgullo</em> de trabajar la tierra con las manos.</p>
+      <ul class="pills" id="pills">
+        <li>Selección</li><li>Cuidado</li><li>Orgullo</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S4 ORGULLO ============ -->
+<section class="open" id="orgullo" aria-labelledby="open-label" data-scene>
+  <div class="open__stage">
+    <div class="open__img">
+      <img src="assets/img/059-whatsapp-image-20261222-052306.jpg" width="1200" height="1600" loading="lazy" alt="Borrego de W Ranch Rebaño a contraluz al atardecer con el logotipo del rancho en el costado">
+    </div>
+    <div class="open__shade" aria-hidden="true"></div>
+    <div class="open__text">
+      <p class="label label--light" id="open-label">Orgullo de rancho</p>
+      <blockquote class="open__quote">
+        <p>
+          <span class="ql"><span style="--i:0">Nos enseñaron que estudiar era</span></span>
+          <span class="ql"><span style="--i:1">para no terminar en el rancho,</span></span>
+          <span class="ql"><span style="--i:2">como si trabajar la tierra fuera</span></span>
+          <span class="ql"><span style="--i:3">un castigo y no un orgullo.</span></span>
+        </p>
+        <footer>— W Ranch Rebaño</footer>
+      </blockquote>
+      <a class="btn btn--primary" href="#contacto" data-wa="Hola, quiero criar con orgullo. Me gustaría información de sus ovinos." data-magnetic><span>Quiero criar con orgullo</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S5 RAZAS ============ -->
+<section class="razas" id="razas" aria-labelledby="razas-title">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="label" data-reveal="up">02 — Razas</p>
+      <h2 id="razas-title" data-reveal="up">Dos razas. Una misma obsesión: <em>rendir más.</em></h2>
+    </header>
+  </div>
+  <div class="stack">
+    <article class="rcard rcard--dark" data-card>
+      <div class="rcard__ph" data-reveal="mask"><div class="mask-in"><img data-par src="assets/img/033-whatsapp-image-20261222-052303.jpg" width="1200" height="1600" loading="lazy" style="object-position:50% 60%" alt="Borrega café de vientre negro de la raza Blackbelly en W Ranch Rebaño"></div></div>
+      <div class="rcard__body">
+        <p class="tag">RAZA · 01/02</p>
+        <h3>Blackbelly</h3>
+        <p>Borrego de pelo, de pelaje café y vientre negro que se reconoce a cien metros. Rústico, adaptable y prolífico: una base ideal para quien busca eficiencia en cada ciclo.</p>
+        <ul class="chips"><li>Raza de pelo</li><li>Rústica y adaptable</li><li>Prolífica</li></ul>
+        <a class="btn btn--primary" href="#contacto" data-wa="Hola, quiero corderas Blackbelly. ¿Qué tienen disponible?" data-magnetic><span>Quiero corderas Blackbelly</span></a>
+      </div>
+    </article>
+    <article class="rcard rcard--sand" data-card>
+      <div class="rcard__ph" data-reveal="mask"><div class="mask-in"><img data-par src="assets/img/005-whatsapp-image-20261222-052114.jpg" width="1200" height="1600" loading="lazy" style="object-position:50% 55%" alt="Borrego Katahdin blanco con su criador entre árboles en W Ranch Rebaño"></div></div>
+      <div class="rcard__body">
+        <p class="tag">RAZA · 02/02</p>
+        <h3>Katahdin</h3>
+        <p>Borrego de pelo que no necesita esquila, con gran habilidad materna y buen rendimiento de carne. Rusticidad y manejo sencillo para producir con más rentabilidad.</p>
+        <ul class="chips"><li>Sin esquila</li><li>Habilidad materna</li><li>Carne de calidad</li></ul>
+        <a class="btn btn--primary" href="#contacto" data-wa="Hola, quiero información de la raza Katahdin." data-magnetic><span>Quiero info de Katahdin</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ S6 SERVICIOS ============ -->
+<section class="svc" id="servicios" aria-labelledby="svc-title" data-hscroll>
+  <div class="svc__stage">
+    <header class="svc__head wrap">
+      <div>
+        <p class="label label--light" data-reveal="up">03 — Servicios</p>
+        <h2 id="svc-title" data-reveal="up">Todo lo que tu rebaño necesita para crecer.</h2>
+      </div>
+      <div class="svc__meter" aria-hidden="true"><span id="svcCount">01 / 06</span><div class="svc__bar"><i id="svcBar"></i></div></div>
+    </header>
+    <div class="svc__viewport" id="svcViewport">
+      <ul class="svc__track" id="svcTrack">
+        <li class="scard" data-spot>
+          <span class="scard__num" aria-hidden="true">01</span>
+          <svg class="scard__icon" viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="32" r="15"/><circle cx="40" cy="32" r="15"/></svg>
+          <h3>Crianza y reproducción</h3>
+          <p>Reproductores bien elegidos y manejo cuidadoso para que cada parto sume valor a tu rebaño.</p>
+          <a class="scard__cta" href="#contacto" data-wa="Hola, quiero cotizar crianza y reproducción de ovinos.">Cotizar esto →</a>
+        </li>
+        <li class="scard" data-spot>
+          <span class="scard__num" aria-hidden="true">02</span>
+          <svg class="scard__icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6 C32 6 14 27 14 40 a18 18 0 0 0 36 0 C50 27 32 6 32 6Z"/><ellipse cx="32" cy="40" rx="10" ry="4.2"/><ellipse cx="32" cy="40" rx="10" ry="4.2" transform="rotate(60 32 40)"/><ellipse cx="32" cy="40" rx="10" ry="4.2" transform="rotate(120 32 40)"/><circle cx="32" cy="40" r="1.6"/></svg>
+          <h3>Venta de semen</h3>
+          <p>Genética de nuestros sementales para mejorar tu propio hato sin partirte la cabeza.</p>
+          <a class="scard__cta" href="#contacto" data-wa="Hola, quiero cotizar la venta de semen.">Cotizar esto →</a>
+        </li>
+        <li class="scard" data-spot>
+          <span class="scard__num" aria-hidden="true">03</span>
+          <svg class="scard__icon" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="12" r="5"/><path d="M32 17v10"/><rect x="16" y="27" width="32" height="30" rx="9"/><path d="M24 38h16M24 46h10"/></svg>
+          <h3>Pie de cría</h3>
+          <p>Ejemplares seleccionados para arrancar o reforzar tu rebaño sobre bases sólidas.</p>
+          <a class="scard__cta" href="#contacto" data-wa="Hola, quiero cotizar pie de cría.">Cotizar esto →</a>
+        </li>
+        <li class="scard" data-spot>
+          <span class="scard__num" aria-hidden="true">04</span>
+          <svg class="scard__icon" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="18" stroke-dasharray="3 4"/><path d="M22 33l7 7 13-15"/></svg>
+          <h3>Corderas comerciales y de registro</h3>
+          <p>Elige corderas para producción comercial o con registro para criar con linaje.</p>
+          <a class="scard__cta" href="#contacto" data-wa="Hola, quiero cotizar corderas comerciales y de registro.">Cotizar esto →</a>
+        </li>
+        <li class="scard" data-spot>
+          <span class="scard__num" aria-hidden="true">05</span>
+          <svg class="scard__icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 6 C48 20 48 28 32 32 C16 36 16 44 44 58"/><path d="M44 6 C16 20 16 28 32 32 C48 36 48 44 20 58"/><path d="M24 14h16M22 50h20M26 22h12M26 42h12"/></svg>
+          <h3>Mejoramiento genético</h3>
+          <p>Selección constante y cruzas planeadas: cada generación busca superar a la anterior.</p>
+          <a class="scard__cta" href="#contacto" data-wa="Hola, quiero cotizar mejoramiento genético para mi rebaño.">Cotizar esto →</a>
+        </li>
+        <li class="scard" data-spot>
+          <span class="scard__num" aria-hidden="true">06</span>
+          <svg class="scard__icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 56V42M24 56V32M38 56V22M52 56V10"/><path d="M8 56h50"/><path d="M12 30l14-10 10 4 16-14"/></svg>
+          <h3>Más rentabilidad en carne</h3>
+          <p>Animales pensados para producir más carne por cabeza y hacer más rentable tu producción.</p>
+          <a class="scard__cta" href="#contacto" data-wa="Hola, quiero más rentabilidad en carne con mi rebaño.">Cotizar esto →</a>
+        </li>
+      </ul>
+    </div>
+    <div class="svc__dots" id="svcDots" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- ============ S7 GENÉTICA ============ -->
+<section class="gen" id="genetica" aria-labelledby="gen-title">
+  <div class="wrap gen__grid">
+    <div class="gen__canvaswrap">
+      <canvas id="helix" class="gen__canvas" aria-hidden="true"></canvas>
+    </div>
+    <div class="gen__text">
+      <p class="label label--light" data-reveal="up">04 — Genética</p>
+      <h2 id="gen-title" data-reveal="up">Mejoramiento genético: ciencia con <em>olor a campo.</em></h2>
+      <p class="gen__lead" data-reveal="up">Cada cruza se planea. Elegimos los reproductores, damos seguimiento a la cría y repetimos lo que funciona. Así cada generación llega más lejos que la anterior.</p>
+      <ol class="gsteps" id="gsteps">
+        <li class="gstep" data-step="1"><span class="gstep__bar"><i></i></span><div><p class="tag">01</p><h3>Selección</h3><p>Reproductores elegidos por su conformación y desempeño.</p></div></li>
+        <li class="gstep" data-step="2"><span class="gstep__bar"><i></i></span><div><p class="tag">02</p><h3>Cruza planeada</h3><p>Combinamos linajes para fijar lo mejor de cada raza.</p></div></li>
+        <li class="gstep" data-step="3"><span class="gstep__bar"><i></i></span><div><p class="tag">03</p><h3>Cría con resultados</h3><p>Corderos y corderas con más potencial de carne.</p></div></li>
+      </ol>
+      <a class="btn btn--primary" href="#contacto" data-wa="Hola, quiero mejorar mi rebaño con su genética." data-magnetic><span>Quiero mejorar mi rebaño</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S8 GALERÍA ============ -->
+<section class="gal" id="galeria" aria-labelledby="gal-title">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="label" data-reveal="up">05 — Galería</p>
+      <h2 id="gal-title" data-reveal="up">Conoce a los <em>ejemplares</em></h2>
+      <p class="sec-head__p" data-reveal="up">Toca una foto para verla en grande.</p>
+    </header>
+  </div>
+  <div class="gal__rows">
+    <div class="gal__row" data-row="a">
+      <div class="gal__track">
+        <button class="gcard" type="button" data-full="assets/img/033-whatsapp-image-20261222-052303.jpg" data-cap="Borrega Blackbelly de vientre negro" aria-label="Ver foto en grande: borrega Blackbelly de vientre negro"><img src="assets/img/033-whatsapp-image-20261222-052303.jpg" width="1200" height="1600" loading="lazy" alt="Borrega Blackbelly café de vientre negro" style="object-position:60% 70%"><span class="gcard__tag">Blackbelly</span></button>
+        <button class="gcard" type="button" data-full="assets/img/005-whatsapp-image-20261222-052114.jpg" data-cap="Borrego Katahdin con su criador" aria-label="Ver foto en grande: borrego Katahdin con su criador"><img src="assets/img/005-whatsapp-image-20261222-052114.jpg" width="1200" height="1600" loading="lazy" alt="Borrego Katahdin blanco con su criador entre árboles"><span class="gcard__tag">Katahdin</span></button>
+        <button class="gcard" type="button" data-full="assets/img/079-whatsapp-image-20261222-052309.jpg" data-cap="Collage Katahdin 2026" aria-label="Ver foto en grande: collage Katahdin 2026"><img src="assets/img/079-whatsapp-image-20261222-052309.jpg" width="1200" height="1600" loading="lazy" alt="Collage Katahdin 2026 con cuatro ejemplares y el logotipo de W Ranch Rebaño"><span class="gcard__tag">Katahdin 2026</span></button>
+        <button class="gcard" type="button" data-full="assets/img/022-whatsapp-image-20261222-052301.jpg" data-cap="Cordera canela en el potrero" aria-label="Ver foto en grande: cordera canela en el potrero"><img src="assets/img/022-whatsapp-image-20261222-052301.jpg" width="1200" height="1600" loading="lazy" alt="Cordera canela de W Ranch Rebaño con su criador en el potrero"><span class="gcard__tag">Corderas</span></button>
+        <button class="gcard" type="button" data-full="assets/img/067-whatsapp-image-20261222-052308.jpg" data-cap="La gorra con el sello del rancho" aria-label="Ver foto en grande: la gorra con el sello del rancho"><img src="assets/img/067-whatsapp-image-20261222-052308.jpg" width="1200" height="1200" loading="lazy" alt="Gorra bordada con el logotipo de W Ranch Rebaño"><span class="gcard__tag">Marca</span></button>
+      </div>
+    </div>
+    <div class="gal__row" data-row="b">
+      <div class="gal__track">
+        <button class="gcard" type="button" data-full="assets/img/022-whatsapp-image-20261222-052301.jpg" data-cap="Detalle de cabeza de la cordera canela" aria-label="Ver foto en grande: detalle de cabeza de la cordera canela"><img src="assets/img/022-whatsapp-image-20261222-052301.jpg" width="1200" height="1600" loading="lazy" alt="Detalle de la cabeza de una cordera canela" style="object-position:70% 40%;--z:1.5;--org:70% 40%"><span class="gcard__tag">Detalle</span></button>
+        <button class="gcard" type="button" data-full="assets/img/033-whatsapp-image-20261222-052303.jpg" data-cap="Detalle de cabeza de la borrega Blackbelly" aria-label="Ver foto en grande: detalle de cabeza de la borrega Blackbelly"><img src="assets/img/033-whatsapp-image-20261222-052303.jpg" width="1200" height="1600" loading="lazy" alt="Detalle de la cabeza de una borrega Blackbelly" style="object-position:78% 42%;--z:1.5;--org:78% 42%"><span class="gcard__tag">Detalle</span></button>
+        <button class="gcard gcard--wide" type="button" data-full="assets/img/059-whatsapp-image-20261222-052306.jpg" data-cap="Borrego a contraluz con el logo del rancho" aria-label="Ver foto en grande: borrego a contraluz con el logo del rancho"><img src="assets/img/059-whatsapp-image-20261222-052306.jpg" width="1200" height="1600" loading="lazy" alt="Borrego a contraluz al atardecer con el logotipo de W Ranch Rebaño" style="object-position:50% 4%"><span class="gcard__tag">Atardecer</span></button>
+        <button class="gcard" type="button" data-full="assets/img/005-whatsapp-image-20261222-052114.jpg" data-cap="Detalle del borrego Katahdin" aria-label="Ver foto en grande: detalle del borrego Katahdin"><img src="assets/img/005-whatsapp-image-20261222-052114.jpg" width="1200" height="1600" loading="lazy" alt="Detalle de un borrego Katahdin blanco" style="object-position:55% 35%;--z:1.5;--org:55% 35%"><span class="gcard__tag">Detalle</span></button>
+        <button class="gcard" type="button" data-full="assets/img/079-whatsapp-image-20261222-052309.jpg" data-cap="Collage Katahdin 2026" aria-label="Ver foto en grande: collage Katahdin 2026"><img src="assets/img/079-whatsapp-image-20261222-052309.jpg" width="1200" height="1600" loading="lazy" alt="Collage Katahdin 2026 de W Ranch Rebaño"><span class="gcard__tag">Katahdin 2026</span></button>
+      </div>
+    </div>
+  </div>
+  <div class="wrap gal__cta">
+    <a class="btn btn--primary" href="#contacto" data-wa="Hola, quiero ver la disponibilidad de ejemplares." data-magnetic><span>Quiero ver disponibilidad</span></a>
+  </div>
+</section>
+
+<dialog class="lb" id="lightbox" aria-label="Foto en grande">
+  <div class="lb__inner" id="lbInner">
+    <img id="lbImg" src="" alt="">
+    <p class="lb__cap" id="lbCap"></p>
+    <button class="lb__btn lb__prev" id="lbPrev" type="button" aria-label="Foto anterior">‹</button>
+    <button class="lb__btn lb__next" id="lbNext" type="button" aria-label="Foto siguiente">›</button>
+    <button class="lb__btn lb__close" id="lbClose" type="button" aria-label="Cerrar">✕</button>
+  </div>
+</dialog>
+
+<!-- ============ S9 PROCESO ============ -->
+<section class="proc" id="proceso" aria-labelledby="proc-title">
+  <div class="wrap proc__grid">
+    <header class="proc__head">
+      <p class="label" data-reveal="up">06 — Cómo trabajamos</p>
+      <h2 id="proc-title" data-reveal="up">De la primera plática a tu <em>primer cordero.</em></h2>
+      <a class="btn btn--primary" href="#contacto" data-wa="Hola, estoy listo para empezar. Quiero platicar sobre mi rebaño." data-magnetic><span>Estoy listo para empezar</span></a>
+    </header>
+    <div class="proc__list" id="procList">
+      <svg class="proc__svg" id="procSvg" aria-hidden="true" focusable="false"></svg>
+      <ol class="psteps">
+        <li class="pstep"><span class="pstep__n">1</span><div><h3>Platícanos qué buscas</h3><p>Pie de cría, corderas, semen o asesoría genética: cuéntanos tu objetivo y el tamaño de tu rebaño.</p></div></li>
+        <li class="pstep"><span class="pstep__n">2</span><div><h3>Te orientamos con honestidad</h3><p>Te recomendamos la raza y los ejemplares que mejor encajan con tu producción.</p></div></li>
+        <li class="pstep"><span class="pstep__n">3</span><div><h3>Conoce los ejemplares</h3><p>Revisamos juntos fotos y características de lo disponible.</p></div></li>
+        <li class="pstep"><span class="pstep__n">4</span><div><h3>Cierra y haz crecer tu rebaño</h3><p>Coordinamos contigo los detalles y empiezas a mejorar tu genética.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S10 MARCA ============ -->
+<section class="brand" id="marca" aria-labelledby="brand-title">
+  <div class="wrap brand__grid">
+    <div class="brand__text">
+      <p class="label label--light" data-reveal="up">07 — Orgullo de marca</p>
+      <h2 id="brand-title" data-reveal="up">Llevamos el rancho <em>puesto.</em></h2>
+      <p data-reveal="up">Del potrero a la gorra: una cabeza de borrego, una W en el cuello y mucho orgullo de campo. Cuando ves nuestro sello, sabes de dónde viene tu genética.</p>
+      <a class="btn btn--light" href="#contacto" data-wa="Hola, quiero ser parte del rebaño W Ranch." data-magnetic><span>Quiero ser parte del rebaño</span></a>
+    </div>
+    <div class="brand__visual" data-reveal="scale">
+      <div class="tilt" id="tilt">
+        <div class="tilt__card">
+          <img src="assets/img/067-whatsapp-image-20261222-052308.jpg" width="1200" height="1200" loading="lazy" alt="Gorra bordada con el logotipo de W Ranch Rebaño y una frase de agradecimiento">
+          <span class="tilt__glare" aria-hidden="true"></span>
+        </div>
+        <div class="seal seal--brand" aria-hidden="true">
+          <div class="seal__in">
+            <svg class="seal__ring" viewBox="0 0 100 100" focusable="false"><text><textPath href="#sealPath" textLength="256" lengthAdjust="spacing">CRIANZA • REPRODUCCIÓN • GENÉTICA • BLACKBELLY • KATAHDIN •</textPath></text></svg>
+            <div class="seal__disc"><img src="assets/img/sello-leon.jpg" width="900" height="851" loading="lazy" alt=""></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S11 PREGUNTAS ============ -->
+<section class="faq" id="preguntas" aria-labelledby="faq-title">
+  <div class="wrap faq__grid">
+    <header class="faq__head">
+      <p class="label" data-reveal="up">08 — Preguntas</p>
+      <h2 id="faq-title" data-reveal="up">Lo que más nos preguntan.</h2>
+      <a class="btn btn--primary" href="#contacto" data-wa="Hola, tengo una duda sobre sus ovinos." data-magnetic><span>Aún tengo una duda</span></a>
+    </header>
+    <div class="acc" id="acc">
+      <div class="acc__item"><h3><button type="button" class="acc__btn" aria-expanded="false" aria-controls="p1" id="b1">¿Qué razas manejan?<i aria-hidden="true"></i></button></h3><div class="acc__panel" id="p1" role="region" aria-labelledby="b1"><div><p>Criamos ovinos de las razas Blackbelly y Katahdin.</p></div></div></div>
+      <div class="acc__item"><h3><button type="button" class="acc__btn" aria-expanded="false" aria-controls="p2" id="b2">¿Venden pie de cría?<i aria-hidden="true"></i></button></h3><div class="acc__panel" id="p2" role="region" aria-labelledby="b2"><div><p>Sí. Escríbenos y te decimos qué ejemplares hay disponibles.</p></div></div></div>
+      <div class="acc__item"><h3><button type="button" class="acc__btn" aria-expanded="false" aria-controls="p3" id="b3">¿Tienen corderas de registro?<i aria-hidden="true"></i></button></h3><div class="acc__panel" id="p3" role="region" aria-labelledby="b3"><div><p>Sí, vendemos corderas comerciales y de registro.</p></div></div></div>
+      <div class="acc__item"><h3><button type="button" class="acc__btn" aria-expanded="false" aria-controls="p4" id="b4">¿Venden semen?<i aria-hidden="true"></i></button></h3><div class="acc__panel" id="p4" role="region" aria-labelledby="b4"><div><p>Sí, ofrecemos venta de semen para mejorar la genética de tu rebaño.</p></div></div></div>
+      <div class="acc__item"><h3><button type="button" class="acc__btn" aria-expanded="false" aria-controls="p5" id="b5">¿Cuánto cuestan los ejemplares?<i aria-hidden="true"></i></button></h3><div class="acc__panel" id="p5" role="region" aria-labelledby="b5"><div><p>Depende de la raza, la edad y el tipo de ejemplar. Escríbenos por WhatsApp y te cotizamos.</p></div></div></div>
+      <div class="acc__item"><h3><button type="button" class="acc__btn" aria-expanded="false" aria-controls="p6" id="b6">¿Dónde están?<i aria-hidden="true"></i></button></h3><div class="acc__panel" id="p6" role="region" aria-labelledby="b6"><div><p>En León, Guanajuato. Escríbenos y coordinamos contigo.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S12 CONTACTO ============ -->
+<section class="contact" id="contacto" aria-labelledby="contact-title">
+  <div class="contact__mark" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="contact__head">
+      <p class="label label--light" data-reveal="up">09 — Contacto</p>
+      <h2 id="contact-title" class="contact__title" data-words>¿Listo para mejorar tu rebaño?</h2>
+      <p class="contact__sub" data-reveal="up">Cuéntanos qué buscas y te respondemos directo por WhatsApp.</p>
+    </header>
+    <div class="contact__grid">
+      <aside class="ccard" data-reveal="left">
+        <h3>Escríbenos directo</h3>
+        <p class="ccard__tel"><a href="tel:+524771326214">+52 477 132 6214</a></p>
+        <a class="btn btn--wa" href="#contacto" data-wa="Hola, quiero información de W Ranch Rebaño." data-magnetic data-hide-nowa><span>Abrir WhatsApp</span></a>
+        <p class="ccard__loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.4 7-12a7 7 0 0 0-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>León, Guanajuato</p>
+        <div class="seal seal--contact" aria-hidden="true">
+          <div class="seal__in">
+            <svg class="seal__ring" viewBox="0 0 100 100" focusable="false"><text><textPath href="#sealPath" textLength="256" lengthAdjust="spacing">CRIANZA • REPRODUCCIÓN • GENÉTICA • BLACKBELLY • KATAHDIN •</textPath></text></svg>
+            <div class="seal__disc"><img src="assets/img/sello-leon.jpg" width="900" height="851" loading="lazy" alt=""></div>
+          </div>
+        </div>
+      </aside>
+
+      <form class="form" id="form" novalidate data-reveal="right" aria-label="Formulario de contacto">
+        <div class="field">
+          <label for="f-nombre">Nombre <span aria-hidden="true">*</span></label>
+          <input id="f-nombre" name="nombre" type="text" autocomplete="name" required placeholder="¿Cómo te llamas?">
+          <p class="field__err" id="err-nombre" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="f-interes">¿Qué te interesa?</label>
+          <select id="f-interes" name="interes">
+            <option>Pie de cría</option>
+            <option>Corderas de registro</option>
+            <option>Corderas comerciales</option>
+            <option>Venta de semen</option>
+            <option>Mejoramiento genético</option>
+            <option>Otra consulta</option>
+          </select>
+        </div>
+        <fieldset class="field field--radio">
+          <legend>Raza</legend>
+          <div class="rchips">
+            <label><input type="radio" name="raza" value="Blackbelly"><span>Blackbelly</span></label>
+            <label><input type="radio" name="raza" value="Katahdin"><span>Katahdin</span></label>
+            <label><input type="radio" name="raza" value="Aún no lo sé" checked><span>Aún no lo sé</span></label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="f-msg">Mensaje <small>(opcional)</small></label>
+          <textarea id="f-msg" name="mensaje" rows="3" placeholder="Cuéntanos el tamaño de tu rebaño o lo que buscas"></textarea>
+        </div>
+        <button class="btn btn--primary btn--block" id="formBtn" type="submit" data-hide-nowa><span>Enviar mi consulta por WhatsApp</span></button>
+        <p class="form__note" id="formNote" aria-live="polite">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <div class="footer__brand">
+      <div class="footer__logo" role="img" aria-label="W Ranch Rebaño, logotipo"></div>
+      <p>Genética con raíz.<br>León, Guanajuato.</p>
+    </div>
+    <nav class="footer__nav" aria-label="Pie de página">
+      <a href="#rancho">El rancho</a>
+      <a href="#razas">Razas</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#genetica">Genética</a>
+      <a href="#galeria">Galería</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <p class="footer__copy">© 2026 W Ranch Rebaño. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<div class="wafab" id="wafab" hidden>
+  <span class="wafab__bubble" id="waBubble" aria-hidden="true">¿Hablamos?</span>
+  <a class="wafab__btn" id="waLink" href="#contacto" aria-label="Escribir por WhatsApp" rel="noopener">
+    <span class="wafab__pulse"></span><span class="wafab__pulse wafab__pulse--2"></span>
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.04 3C9.4 3 4 8.38 4 15.02c0 2.12.56 4.19 1.62 6.01L4 29l8.12-1.57a12.02 12.02 0 0 0 3.92.66C22.68 28.09 28 22.7 28 16.07 28 9.4 22.68 3 16.04 3zm0 22.1c-1.2 0-2.37-.2-3.48-.6l-.5-.18-4.8.93.97-4.67-.2-.52a10 10 0 0 1-1.5-5.3c0-5.5 4.5-9.97 10.04-9.97 5.5 0 9.96 4.4 9.96 9.9 0 5.52-4.46 10.4-9.96 10.4zm5.5-7.5c-.3-.15-1.78-.88-2.06-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.96 1.18-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.64-.93-2.25-.25-.58-.5-.5-.68-.5h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.03-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.1 3.2 5.1 4.5.7.3 1.27.48 1.7.62.72.23 1.37.2 1.88.12.58-.09 1.78-.73 2.03-1.43.25-.7.25-1.3.18-1.43-.08-.12-.28-.2-.58-.35z"/></svg>
+  </a>
+</div>
+
+</body>
+</html>
